@@ -25,4 +25,4 @@ python main.py
 - 若未检测到 NVIDIA 驱动或 pynvml，会自动回退为模拟数据。
 
 许可证
-MIT（根据需要替换）
+Apache-2.0 license
